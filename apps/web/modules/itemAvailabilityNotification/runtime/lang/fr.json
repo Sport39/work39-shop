@@ -1,0 +1,53 @@
+{
+  "itemAvailabilityNotification": {
+    "frontend": {
+      "formHintText": "Nous vous informerons volontiers dès que l'article sera de nouveau disponible.",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceHolder": "Adresse e-mail",
+      "subscriptionSucceed": "Nous vous avons envoyé un e-mail pour confirmer votre inscription. Veuillez vérifier votre boîte de réception.",
+      "subscriptionFailed": "Une erreur est survenue lors de l'inscription !",
+      "invalidMail": "L'adresse e-mail n'est pas valide",
+      "submitLabel": "Envoyer",
+      "formLabel": "Formulaire de notification de disponibilité",
+      "privacyPolicyLink": "Politique de confidentialité (s'ouvre dans un nouvel onglet)",
+      "readAndAccepted": "J'ai lu et j'accepte la {privacyPolicy}",
+      "securityVerification": "Contrôle de sécurité",
+      "subscribeButton": "S'inscrire à la notification de disponibilité",
+      "turnstileFailed": "Le contrôle de sécurité a échoué. Veuillez réessayer.",
+      "privacyHintText": "En m'inscrivant, je confirme avoir lu la {privacyPolicy}.",
+      "confirmationSucceed": "Merci. Nous vous informerons dès que l'article souhaité sera de nouveau disponible.",
+      "confirmationFailed": "Une erreur est survenue lors de la confirmation de votre inscription !",
+      "openButton": "M'avertir de la disponibilité",
+      "closeButton": "Fermer le formulaire"
+    },
+    "widget": {
+      "widgetLabel": "Notification de disponibilité",
+      "placementLabel": "Position du formulaire",
+      "placementBlock": "À l'emplacement de ce bloc",
+      "placementBuybox": "Sous la zone d'achat",
+      "placementBuyboxHint": "Notification de disponibilité : le formulaire s'affiche sous la zone d'achat. Ce bloc ne contient que les réglages et est invisible dans la boutique. Ne pas le supprimer.",
+      "placementCartButton": "Sous le bouton d'ajout au panier",
+      "placementCartButtonHint": "Notification de disponibilité : le bouton s'affiche sous le bouton d'ajout au panier. Ce bloc ne contient que les réglages et est invisible dans la boutique. Ne pas le supprimer.",
+      "displayLabel": "Affichage",
+      "displayForm": "Afficher directement le formulaire",
+      "displayOverlay": "Bouton ouvrant le formulaire dans une fenêtre",
+      "displayOverlayOnly": "Bouton avec fenêtre. C'est le seul affichage possible à cette position.",
+      "customClass": "Classe personnalisée",
+      "formVisibilityTypeLabel": "Afficher le formulaire si",
+      "sendMailTypeLabel": "Envoyer la notification si",
+      "conditionTypeAvailability": "Disponibilité de la variante",
+      "conditionTypeStock": "Stock de la variante",
+      "conditionComparisonEQ": "est égal à",
+      "conditionComparisonLT": "est inférieur à",
+      "conditionComparisonLTE": "est inférieur ou égal à",
+      "conditionComparisonGT": "est supérieur à",
+      "conditionComparisonGTE": "est supérieur ou égal à",
+      "conditionCompareToCurrentLabel": "Valeur au moment de l'inscription",
+      "conditionCompareToValueLabel": "valeur fixe",
+      "conditionCompareToLabel": "Valeur de comparaison",
+      "hideForMainVariationLabel": "Pour les articles à plusieurs variantes, toujours masquer pour la variante principale",
+      "showPrivacyHintLabel": "Afficher une note sur la politique de confidentialité",
+      "requirePrivacyHintLabel": "Demander le consentement à la politique de confidentialité par une case à cocher"
+    }
+  }
+}

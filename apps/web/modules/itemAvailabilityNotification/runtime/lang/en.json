@@ -1,0 +1,53 @@
+{
+  "itemAvailabilityNotification": {
+    "frontend": {
+      "formHintText": "We will be happy to let you know as soon as the item is available again.",
+      "emailLabel": "Email address",
+      "emailPlaceHolder": "Email address",
+      "subscriptionSucceed": "We have sent you an email to confirm your registration. Please check your inbox.",
+      "subscriptionFailed": "An error occurred during registration!",
+      "invalidMail": "The email address is invalid",
+      "submitLabel": "Send",
+      "formLabel": "Availability notification form",
+      "privacyPolicyLink": "Privacy policy (opens in a new tab)",
+      "readAndAccepted": "I have read and accept the {privacyPolicy}",
+      "securityVerification": "Security check",
+      "subscribeButton": "Sign up for the availability notification",
+      "turnstileFailed": "The security check failed. Please try again.",
+      "privacyHintText": "By signing up, I confirm that I have read the {privacyPolicy}.",
+      "confirmationSucceed": "Thank you. We will notify you as soon as the item is available again.",
+      "confirmationFailed": "An error occurred while confirming your registration!",
+      "openButton": "Notify me when available",
+      "closeButton": "Close form"
+    },
+    "widget": {
+      "widgetLabel": "Availability notification",
+      "placementLabel": "Position of the form",
+      "placementBlock": "At the position of this block",
+      "placementBuybox": "Below the buy box",
+      "placementBuyboxHint": "Availability notification: the form is shown below the buy box. This block only holds the settings and is invisible in the shop. Please do not delete it.",
+      "placementCartButton": "Below the add to cart button",
+      "placementCartButtonHint": "Availability notification: the button is shown below the add to cart button. This block only holds the settings and is invisible in the shop. Please do not delete it.",
+      "displayLabel": "Display",
+      "displayForm": "Show the form directly",
+      "displayOverlay": "Button that opens the form in an overlay",
+      "displayOverlayOnly": "Button with overlay. This is the only display available at this position.",
+      "customClass": "Custom class",
+      "formVisibilityTypeLabel": "Show the form if",
+      "sendMailTypeLabel": "Send the notification if",
+      "conditionTypeAvailability": "Availability of the variation",
+      "conditionTypeStock": "Stock of the variation",
+      "conditionComparisonEQ": "is equal to",
+      "conditionComparisonLT": "is less than",
+      "conditionComparisonLTE": "is less than or equal to",
+      "conditionComparisonGT": "is greater than",
+      "conditionComparisonGTE": "is greater than or equal to",
+      "conditionCompareToCurrentLabel": "Value at the time of registration",
+      "conditionCompareToValueLabel": "fixed value",
+      "conditionCompareToLabel": "Comparison value",
+      "hideForMainVariationLabel": "For items with several variations, always hide for the main variation",
+      "showPrivacyHintLabel": "Show a note about the privacy policy",
+      "requirePrivacyHintLabel": "Obtain consent to the privacy policy with a checkbox"
+    }
+  }
+}

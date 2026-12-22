@@ -182,6 +182,7 @@
                     </UiButton>
                   </SfTooltip>
                 </div>
+                <ItemAvailabilityNotificationBuybox placement="cartButton" :product="product" class="mt-4" />
 
                 <div class="mt-4 typography-text-xs flex gap-1">
                   <span>{{ t('common.labels.asterisk') }}</span>
