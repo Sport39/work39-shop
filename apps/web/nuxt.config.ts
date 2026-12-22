@@ -144,6 +144,7 @@ export default defineNuxtConfig({
     },
   },
   modules: [
+    './modules/itemAvailabilityNotification',
     '@plentymarkets/shop-core',
     '@plentymarkets/shop-module-mollie',
     '@plentymarkets/shop-module-gtag',
