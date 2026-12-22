@@ -8,7 +8,7 @@
       class="w-full"
       aria-haspopup="dialog"
       data-testid="item-availability-notification-open"
-      @click="open"
+      @click="openOverlay"
     >
       <template #prefix>
         <SfIconEmail size="sm" aria-hidden="true" />
@@ -88,6 +88,18 @@ const openButton = ref<{ $el?: HTMLElement } | null>(null);
 watch(title, (element) => (element ? element.focus() : openButton.value?.$el?.focus?.()), { flush: 'post' });
 
 const product = computed(() => props.product || currentProduct.value);
+
+const { isVariationSelected } = useItemAvailabilityNotification();
+const { send } = useNotification();
+
+// The overlay covers the variation selection, so a missing selection is reported before it opens.
+const openOverlay = () => {
+  if (!isEditMode.value && !isVariationSelected(product.value)) {
+    send({ type: 'negative', message: t('itemAvailabilityNotification.frontend.selectVariation') });
+    return;
+  }
+  open();
+};
 
 const fieldProps = computed(() => ({
   product: product.value,

@@ -106,7 +106,7 @@ const emit = defineEmits<{ success: [] }>();
 const emailId = useId();
 const privacyId = useId();
 
-const { subscribe } = useItemAvailabilityNotification();
+const { subscribe, isVariationSelected } = useItemAvailabilityNotification();
 
 // t() prefers texts edited in the shop editor (stored below "translated."), <i18n-t> does not know them.
 // The locale is passed explicitly, otherwise te() also finds edited texts of the fallback language.
@@ -159,6 +159,14 @@ const isValid = () => {
 };
 
 const submit = async () => {
+  if (!isVariationSelected(props.product)) {
+    send({
+      type: 'negative',
+      message: t('itemAvailabilityNotification.frontend.selectVariation'),
+    });
+    return;
+  }
+
   if (turnstileSiteKey && !turnstileToken.value) {
     send({
       type: 'negative',

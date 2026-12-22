@@ -7,6 +7,7 @@
       "subscriptionSucceed": "Nous vous avons envoyé un e-mail pour confirmer votre inscription. Veuillez vérifier votre boîte de réception.",
       "subscriptionFailed": "Une erreur est survenue lors de l'inscription !",
       "invalidMail": "L'adresse e-mail n'est pas valide",
+      "selectVariation": "Veuillez d'abord sélectionner toutes les options de la variante souhaitée.",
       "submitLabel": "Envoyer",
       "formLabel": "Formulaire de notification de disponibilité",
       "privacyPolicyLink": "Politique de confidentialité (s'ouvre dans un nouvel onglet)",

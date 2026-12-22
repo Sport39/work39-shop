@@ -1,3 +1,4 @@
+import { productGetters, type Product } from '@plentymarkets/shop-api';
 import type {
   ItemAvailabilityNotificationConfirmParams,
   ItemAvailabilityNotificationEndpoints,
@@ -24,6 +25,18 @@ export const isSubscriptionSuccessful = (data: ItemAvailabilityNotificationRespo
 };
 
 export const useItemAvailabilityNotification = () => {
+  const { attributes, itemId, getCombination } = useProductAttributes();
+
+  /**
+   * False while the selected attributes don't lead to a variation. The shop clears the other attributes if a value is
+   * selected that doesn't exist in this combination, but keeps the product data of the variation shown before.
+   * Without this check that variation would be subscribed instead of the one the customer is looking for.
+   */
+  const isVariationSelected = (product: Product): boolean => {
+    const belongsToProduct = Number(itemId.value) === Number(productGetters.getItemId(product));
+    return !belongsToProduct || attributes.value.length === 0 || getCombination() !== null;
+  };
+
   const subscribe = async (
     params: ItemAvailabilityNotificationParams,
   ): Promise<{ success: boolean; error: unknown }> => {
@@ -46,5 +59,5 @@ export const useItemAvailabilityNotification = () => {
     }
   };
 
-  return { subscribe, confirm };
+  return { subscribe, confirm, isVariationSelected };
 };
